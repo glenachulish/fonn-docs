@@ -1,14 +1,14 @@
 {
   "channel": "",
   "videos": {
-    "playing": "",
-    "applemusic": "",
-    "sets": "",
+    "playing": "https://youtube.com/shorts/UHRcHcvXEOU?feature=share",
+    "applemusic": "https://youtube.com/shorts/mIHP7RUinHA?feature=share",
+    "sets": "https://youtu.be/aS0BgJnjsQQ",
     "collections": "",
-    "ratings": "",
+    "ratings": "https://youtube.com/shorts/SCdsjZhYqZo?feature=share",
     "filters": "",
-    "marking": "",
-    "metronome": "",
-    "sound": ""
+    "marking": "https://youtube.com/shorts/yg0qdWo3kPo?feature=share",
+    "metronome": "https://youtube.com/shorts/kBx6h1HQxto?feature=share",
+    "instruments and drones": "https://youtube.com/shorts/CD5NI5kpA0U?feature=share"
   }
 }
