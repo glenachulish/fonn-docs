@@ -15,6 +15,11 @@ the internet.
 Email **88_intake.troupes@icloud.com**. Say which device you are on and what
 you were doing, and include a screenshot if there is anything to see.
 
+## How-to videos
+
+Short videos on the core tasks — playing and looping a tune, sets, collections,
+marking the music, the metronome and more: [How-to videos](howto.md).
+
 ## Common questions
 
 **Is Fonn free? What is the 20-tune limit?**

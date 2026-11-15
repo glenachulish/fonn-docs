@@ -10,5 +10,6 @@ together into sets. On iPhone, iPad and Mac, and off the internet.
 
 - [Privacy policy](privacy.md)
 - [Support](support.md)
+- [How-to videos](howto.md)
 
 Questions: **88_intake.troupes@icloud.com**
