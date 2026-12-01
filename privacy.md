@@ -5,12 +5,16 @@ permalink: /privacy
 
 # Privacy Policy — Fonn
 
-*Last updated: 5 November 2026*
+*Last updated: 1 December 2026*
 
 Fonn collects nothing.
 
-That is the whole policy, but the App Store requires it spelled out, and a
-one-line answer to a serious question deserves the detail behind it.
+That is the whole policy, but the App Store and Google Play require it spelled
+out, and a one-line answer to a serious question deserves the detail behind it.
+
+It covers Fonn on iPhone, iPad and Mac, and Fonn for Android. Most of it
+applies to both. Where Android differs, the section
+[Fonn for Android](#fonn-for-android) says how.
 
 ## What the app stores, and where
 
@@ -43,7 +47,9 @@ than this one.
   ways described below.
 - No Fonn accounts, and Fonn does not collect your email address, name or
   location.
-- No third-party SDKs.
+- No third-party SDKs. (On Android, Fonn uses two of Google's own libraries:
+  Google Play Billing for the purchase and Block Store for the tune count. Both
+  are described below.)
 
 ## When Fonn does use the internet
 
@@ -143,11 +149,55 @@ you have added, on your device and in your own iCloud account (including iCloud
 Keychain), so that the limit survives a reinstall. That count is a number and
 nothing else.
 
+## Fonn for Android
+
+Fonn for Android keeps the same promise: no account, no server, no analytics,
+no advertising, and nothing about you sent to the developer. It does less than
+the Apple version, so less of the above applies. This is how it differs.
+
+**Where your library is kept.** In a database and files inside the app's own
+storage on your phone or tablet. There is no iCloud sync on Android, and no
+Google Drive sync.
+
+**Android's own backup.** If you have Backup switched on for your device
+(Settings → Google → Backup), Android may include Fonn's data in your own
+backup to your Google Account, so it comes back if you reinstall or move to a
+new phone. That is Google's service under your own Google Account, covered by
+Google's privacy policy. The developer has no access to it.
+
+**Buying the full version.** The one-off purchase that lifts the 20-tune limit
+is made and processed entirely by Google, through Google Play, using Google's
+Play Billing library. Fonn never sees your payment details, and the developer
+receives no personal information about who bought it. The app only asks Google
+Play whether this Google Account owns the full version, and remembers the
+answer on your phone. Refunds are through Google Play.
+
+**The tune count.** To make the limit survive a reinstall, Fonn keeps the count
+of tunes you have added on your phone and in Google's Block Store, which is
+kept with your device's own backup and encrypted end to end where the device
+supports it. It is a number and nothing else.
+
+**When it uses the internet.** Searching or opening a tune on thesession.org,
+and fetching an instrument's sounds the first time you choose it (from
+`paulrosen.github.io`), as described above. Tapping a link attached to a tune
+opens it in your browser. The Apple Music, Spotify, Bandcamp, DuckDuckGo and
+website searches described above are not in the Android version.
+
+**The microphone.** Only the tuner uses it. Android asks your permission the
+first time. The tuner listens and shows you a pitch, and keeps nothing. You can
+withdraw the permission in Android's Settings → Apps → Fonn → Permissions.
+
+**Notifications.** Android may ask to let Fonn show notifications. Fonn uses
+this only for the playback controls shown while music is playing.
+
+There is no camera, photo or recording feature on Android yet. If one is added,
+this policy will be updated before it ships.
+
 ## Children
 
 Fonn has no accounts, no messaging, no user-generated content visible to anyone
-else, and no advertising. The one purchase is made through Apple's App Store, as
-above. Fonn collects nothing from anyone of any age.
+else, and no advertising. The one purchase is made through Apple's App Store or
+Google Play, as above. Fonn collects nothing from anyone of any age.
 
 ## Changes
 
