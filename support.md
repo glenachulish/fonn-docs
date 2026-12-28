@@ -28,8 +28,8 @@ long as you like. Everything you have added stays fully usable: you can play,
 practise, edit, build sets and export. After 20 additions you cannot add more
 until you unlock the full version with a single one-off in-app purchase. There
 is no subscription. The limit counts tunes you have added, not tunes you
-currently have, so deleting tunes does not free up places. The six starter
-tunes on iPhone do not count, and a new setting of a tune you already have
+currently have, so deleting tunes does not free up places. The starter
+tunes Fonn comes with do not count, and a new setting of a tune you already have
 joins it as a version rather than counting as another tune.
 
 **How do I unlock the full version, and how do I restore it?**

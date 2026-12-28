@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Privacy Policy — Fonn
 
-*Last updated: 1 December 2026*
+*Last updated: 22 December 2026*
 
 Fonn collects nothing.
 
@@ -21,7 +21,8 @@ applies to both. Where Android differs, the section
 Your tunes, settings of them, sets, collections, notes, ratings, tags, links,
 practice tempos and practice loops are kept in a database inside the app's own container on your
 device. Recordings you make and files you import — audio, video, PDFs, photos
-of sheet music — are kept as files in that same container.
+of sheet music, and any documents you add to Resources — are kept as files in
+that same container.
 
 There is no Fonn account, no Fonn server and no Fonn sign-in, and there never
 will be. Nobody, including the developer, can see your library.
@@ -31,8 +32,14 @@ own iCloud account**, so the same tunes are on your iPhone, your iPad and your
 Mac. It goes into your account's private database. Apple encrypts it, the
 developer has no access to it and no way to ask for access, and no other user
 of Fonn can reach it. The syncing is between your devices and your iCloud;
-nobody else is party to it. Switch it off and the copy on the device stays,
-and simply stops syncing.
+nobody else is party to it. Recordings and other files travel the same way,
+through Fonn's own folder in your iCloud. Switch it off and the copy on the
+device stays, and simply stops syncing.
+
+On iPhone, iPad and Mac, the Your Practice page shows how long you have used
+Fonn and which tunes, sets and collections you opened most. That record is kept
+with your library, on your devices and in your own iCloud, and is for you alone.
+It is never sent to the developer or to anyone else.
 
 If you have iCloud Backup switched on, your device may also include the app's
 data in your own encrypted backup. Both that and the sync above are Apple's
@@ -96,6 +103,19 @@ it plays with no signal. The rest are downloaded once, from
 `paulrosen.github.io`, the first time you choose them, and kept on your device
 afterwards. You can delete them again in Settings.
 
+**Identifying a tune with FolkFriend.** On iPhone, iPad and Mac, you can ask
+FolkFriend, a separate service that recognises tunes, what a recording is. Fonn
+opens its website, folkfriend.app, inside the app, and your device contacts that
+site as your browser would. Nothing is given to it until you choose to identify a
+recording (**Import and Identify**, **Identify with FolkFriend**, or, in earlier
+versions, **Send the Recording**). Fonn then hands that recording to the page, or
+part of it at a time. If you chose several, each follows
+in turn, and you can stop after any of them. The recording's file name, which may
+include the tune's name, goes with it. If you use FolkFriend's own
+microphone button instead, it listens through your microphone. FolkFriend is not
+part of Fonn, and what it does with a recording is theirs to describe, not mine.
+If you would rather not send one, name the tune yourself.
+
 **Opening a web page you asked for.** Fonn can show a page — a tune archive, a
 YouTube or Vimeo video attached to a tune — in a web view inside the app. At that moment
 your device contacts that site as your browser would, and what they collect is
@@ -110,7 +130,9 @@ contacts nothing, apart from iCloud fetching a recording if you use iCloud sync.
 If you record yourself playing, or use the tuner, iOS asks your permission for
 the microphone the first time. A recording is written straight to a file in the
 app's own container. The tuner listens and shows you a pitch, and keeps
-nothing. Neither is transmitted, processed elsewhere, or transcribed.
+nothing. Fonn does not transmit or transcribe either of them. A recording leaves
+the app only if you share it, sync it through your own iCloud, or send it to
+FolkFriend, as described above.
 
 You can withdraw the permission at any time in Settings, under Privacy &
 Security → Microphone, or under Fonn's own entry in Settings.
@@ -119,7 +141,8 @@ Security → Microphone, or under Fonn's own entry in Settings.
 
 Photographing printed music uses the camera, and attaching an existing picture
 uses your photo library — both only when you choose them, and both stay in the
-app's own container. Photographs are never uploaded.
+app's own container. Fonn never uploads them, other than to your own
+iCloud if you use sync. They go to someone else only in a file you choose to share.
 
 Reading the notes off a photograph happens on your device, using Apple's own
 text recognition. The image does not leave the phone to be read.
@@ -129,7 +152,7 @@ text recognition. The image does not leave the phone to be read.
 Exporting a tune or a whole library uses the standard share sheet, so the file
 goes wherever you choose to send it and nowhere else. A shared Fonn file carries
 the tune or set, its notes, its links with their names and practice loops, and
-its PDFs. It does not carry your recordings, videos or photos.
+its PDFs and photos of sheet music. It does not carry your recordings or videos.
 
 Fonn's own storage is not browsable from the Files app. Everything comes out
 through the app — export a library, or share a single recording — which is
@@ -180,8 +203,8 @@ supports it. It is a number and nothing else.
 **When it uses the internet.** Searching or opening a tune on thesession.org,
 and fetching an instrument's sounds the first time you choose it (from
 `paulrosen.github.io`), as described above. Tapping a link attached to a tune
-opens it in your browser. The Apple Music, Spotify, Bandcamp, DuckDuckGo and
-website searches described above are not in the Android version.
+opens it in your browser. FolkFriend, and the Apple Music, Spotify, Bandcamp,
+DuckDuckGo and website searches described above, are not in the Android version.
 
 **The microphone.** Only the tuner uses it. Android asks your permission the
 first time. The tuner listens and shows you a pitch, and keeps nothing. You can
