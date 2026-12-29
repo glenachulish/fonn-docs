@@ -70,6 +70,13 @@ Fonn is sent — no account, no identifier — and only your search terms and th
 tune you chose travel. What that site logs is governed by their privacy policy,
 not this one.
 
+**Donating to The Session.** On iPhone, iPad and Mac, Fonn now and then offers a
+link to give to thesession.org, which is run on donations. Nothing is sent unless
+you tap Donate, which opens The Session's PayPal page in your browser. Your
+donation is between you, them and PayPal. Fonn takes no part of it and isn't told
+whether you gave. Fonn counts the tunes you bring in from The Session, on your
+device only, to know when to ask.
+
 **Finding tunes elsewhere.** When you add a tune from a website or the FluteFling
 catalogue, your device contacts the site you chose: abcnotation.com,
 tunearch.org, nigelgatherer.com, norbeck.nu, flutefling.scot, or any address you
